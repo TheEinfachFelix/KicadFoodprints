@@ -195,4 +195,9 @@
 		(uuid "196bfed1-969d-49d4-8b45-1c3578ee0896")
 	)
 	(embedded_fonts no)
+	(model "${MY_3DMODEL_DIR}/Felix/VC-D-40-A.step"
+		(offset (xyz 15.85 0.15 -1.6))
+		(scale (xyz 1 1 1))
+		(rotate (xyz -90 0 180))
+	)
 )
